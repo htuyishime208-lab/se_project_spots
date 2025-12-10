@@ -90,15 +90,12 @@
 .modal__input::placeholder{
     color: #2121214d;
 }
-.modal__error{
-  display: block;
-  color: red;
-  margin-top: 8px;
 
-}
 
 .modal__error_visible{
   display: block;
+  color: red;
+  margin-top: 8px;
 
 
 }

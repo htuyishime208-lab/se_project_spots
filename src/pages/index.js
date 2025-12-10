@@ -1,3 +1,6 @@
+import "./index.css";
+import { enableValidation, ValidationConfig, disableButton } from "./validation.js";
+
 const initialCards= [
   {
 
@@ -154,7 +157,7 @@ const cardElement= getCardElement(
   );
   cardsList.prepend(cardElement);
   evt.target.reset();
-  disableButton(newSaveButton, Settings);
+  disableButton(newSaveButton, ValidationConfig);
   newPostModal.classList.remove("modal_is-opened");
 }
 newPostCloseBtn.addEventListener("click", function () {
@@ -171,3 +174,7 @@ initialCards.forEach(function (card){
   
       
 });
+
+enableValidation(ValidationConfig);
+
+
