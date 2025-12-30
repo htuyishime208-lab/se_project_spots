@@ -14,21 +14,24 @@
 <body>
   <div class="page"> 
 <header class="header">
-  <img src="./images/Logo.png" alt="Spots Logo" class="header__logo">
+  <img  class="header__logo">
 </header>
 <main class="content">
 <section class="profile page__section">
-<img src="./images/avatar.jpg" alt="Bessie" class="profile__avatar">
+  <div class="profile__avatar-container">
+  <button class=" profile__avatar-btn">
+    <img class="profile__avatar-pencil" />
+  </button>
+<img  class="profile__avatar"/>
+</div>
 <div class="profile__column">
 <h1 class="profile__name"> Bessie Coleman </h1>
 <p class="profile__description">Civil Aviator </p>
-<button type="button" class="profile__edit-btn">
-  <img src="./images/editlogo.svg" alt=" icon"> Edit Profile
+<button type="button" class="profile__edit-btn">  Edit Profile
 </button>
 </div>
-<button type="button" class="profile__new-post-btn">
-  <img src="./images/plus.svg" alt=" sign"> New Post
-</button>
+<button type="button" class="profile__new-post-btn"> New Post
+ </button>
 </section>
 
 <section class="cards page__section">
@@ -40,7 +43,7 @@
       <div class="card__content">
         <h2 class="card__title"> Val Thorens</h2>
         <button type="button" class="card__like-btn">
-   <img src="./images/like.svg" alt=" like"></button>
+   </button>
        </div>
     </li>
 
@@ -49,7 +52,7 @@
       <div class="card__content">
         <h2 class="card__title"> Restaurent Terrace</h2>
         <button type="button" class="card__like-btn">
-   <img src="./images/like.svg" alt=" like"></button>
+  </button>
           </div>
     </li>
 
@@ -58,7 +61,7 @@
       <div class="card__content">
         <h2 class="card__title"> An outdoor cafe</h2>
         <button type="button" class="card__like-btn">
-   <img src="./images/like.svg" alt=" like"></button>
+   </button>
 
 
       </div>
@@ -69,7 +72,7 @@
       <div class="card__content">
         <h2 class="card__title"> A very long bridge, over the forest...</h2>
         <button type="button" class="card__like-btn">
-   <img src="./images/like.svg" alt=" like"></button>
+   </button>
 
 
       </div>
@@ -80,7 +83,7 @@
       <div class="card__content">
         <h2 class="card__title"> Tunnel with morning light</h2>
         <button type="button" class="card__like-btn">
-   <img src="./images/like.svg" alt=" like"></button>
+   </button>
 
       </div>
     </li>
@@ -90,17 +93,13 @@
       <div class="card__content">
         <h2 class="card__title"> Mountain house</h2>
         <button type="button" class="card__like-btn">
-   <img src="./images/like.svg" alt=" like"></button>
-
-
+  </button>
 
       </div>
     </li>
 
-
     </template>
-
-        
+   
   </ul>
 </section>
 
@@ -152,7 +151,6 @@
 </div>
   </div>
 
-
 <div class="modal " id="preview-modall">
 <div class=" modal__image-container">
   <button type="button" class=" modal__close-btn modal__close-btn_type-preview">X</button>
@@ -163,5 +161,30 @@
 </div> 
 </div>
   
+<div class="modal " id = "avatar-modal">
+<div class=" modal__container">
+  <button type="button" class="modal__close-btn">X</button>
+  <h2 class="modal__title"> Edit Avatar</h2>
+  <form class="modal__form" id =" edit-avatar-form"> 
+    <label for="profile-avatar-input" class="modal__label">
+     Avatar
+    <input id ="profile-avatar-input" type="text" class="modal__input" placeholder="type your name" required minlength="2" maxlength="40"/>
+      <span id="profile-avatar-input-error" class="modal__error_visible"> </span>
+  </label>
+     <button type="submit" class="modal__save-btn">save</button>
+  </form>
+</div>
+  </div> 
+
+  <div class="modal " id = "delete-modal">
+<div class=" modal__container">
+  <button type="button" class="modal__close-btn">X</button>
+  <h2 class="modal__title"> Are you Sure you want to delete this Image</h2>
+  <form class="modal__form-delete" id =" delete-form"> 
+       <button type="submit" class="modal__save-btn">Delete</button>
+     <button type="button" class="modal__cancel-btn">Cancel</button>
+  </form>
+</div>
+  </div>
 </body>
 </html>
