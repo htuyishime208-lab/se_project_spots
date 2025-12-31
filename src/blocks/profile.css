@@ -10,7 +10,43 @@
     height: 190px;
     width: 190px;
     margin-right: 20px;
+    background-image: url(../images/avatar.jpg);
+
+    }
+
+
+.profile__avatar-container{
+ position: relative;
+ margin-right: 20px;
+
 }
+
+.profile__avatar-btn{
+    position: absolute;
+    width: 190px;
+    height: 190px;
+    background-image: url(../images/pen.png);   
+    background-repeat: no-repeat;
+    background-position: 35px bottom;   
+    background-size: auto 10%;         
+    padding-left: 0px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    visibility: hidden;
+    
+
+}
+
+.profile__avatar-btn::after{
+    content: "edit avatar" ;
+}
+
+.profile__avatar-container:hover .profile__avatar-btn{
+    visibility: visible;
+
+}
+
 
 .profile__column{
     display: flex;
@@ -46,6 +82,12 @@ margin-top: auto;
 opacity: 1;
 transition: opacity 0.3s ease;
 cursor: pointer;
+background-image: url(../images/editlogo.svg) ;
+background-repeat: no-repeat;
+background-position: 60px center;   
+background-size: 8%;         
+padding-left: 0;
+
 }
 
 .profile__edit-btn:hover{
@@ -63,12 +105,18 @@ opacity: 0.3;
     opacity: 1;
     transition: opacity 0.3s ease;
     cursor: pointer;
+    background-image: url(../images/plus.svg);
+    background-repeat: no-repeat;
+    background-position: 20px center;   
+    background-size: auto 50%;         
+    padding-left: 50px;
+
+
 }
 .profile__new-post-btn:hover{
     opacity: 0.5;
     
 }
-
 
 
 @media screen and (max-width: 627px) {
@@ -109,4 +157,30 @@ opacity: 0.3;
         width: 100%;
         max-width: 288px;
     }
+    .profile__avatar-container{
+        margin: 0;
+        width: 100%;
+        max-width: 288px;
+        position: relative;
+    }
+
+    .profile__avatar-btn{
+        margin: 0 0 20px;
+        width: 100%;
+        max-width: 288px;
+        position: absolute;
+        visibility: hidden;
+    }
+    .profile__avatar-btn::after{
+        content: "edit avatar" ;
+    }
+    
+
+    .profile__avatar-container:hover .profile__avatar-btn{
+        visibility: visible;
+        margin: 0;
+        width: 100%;
+        max-width: 288px;
+    }
+
 }

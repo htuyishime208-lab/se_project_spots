@@ -17,6 +17,7 @@
     height: 20px;
     border: none;
     background:transparent;
+    background-image: url(../images/like.svg);
     background-repeat: no-repeat;
     background-position: center;
     opacity: 0.3;

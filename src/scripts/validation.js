@@ -1,4 +1,4 @@
- export const ValidationConfig = {
+ const ValidationConfig = {
   formSelector: ".modal__form",
   inputSelector: ".modal__input",
   submitButtonSelector: ".modal__save-btn",
@@ -44,7 +44,7 @@ const hasInvalidInput = (inputList) => {
   });
 };
 
-export const disableButton = (buttonElement, Config) => {
+ const disableButton = (buttonElement, Config) => {
    
 buttonElement.disabled = true;
 };
@@ -79,7 +79,7 @@ const setEventListeners = (formElement, Config) => {
 
 
 
- export const enableValidation = (Config) => {
+ const enableValidation = (Config) => {
   const formList = document.querySelectorAll(Config.formSelector);
   formList.forEach((formElement) => {
     
@@ -87,7 +87,7 @@ const setEventListeners = (formElement, Config) => {
   });
 };
 
-
+module.exports = {enableValidation, disableButton, ValidationConfig}
 
 
 
